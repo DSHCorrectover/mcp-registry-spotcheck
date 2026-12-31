@@ -1,6 +1,6 @@
 {
  "name": "mcp-spotcheck",
- "version": "0.1.0",
+ "version": "0.1.1",
  "description": "Independent spot-check of MCP registry endpoints: read-only initialize probes for anonymous-handshake exposure and claim drift. Read-only, zero dependencies.",
  "bin": {
   "mcp-spotcheck": "bin/spotcheck.js"
