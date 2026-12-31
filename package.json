@@ -1,12 +1,29 @@
 {
-  "name": "@correctover/spotcheck",
-  "version": "0.1.0",
-  "description": "Independent spot-check of MCP registry endpoints: read-only initialize probes for anonymous-handshake exposure and claim drift. Read-only, zero dependencies.",
-  "bin": { "spotcheck": "bin/spotcheck.js" },
-  "scripts": { "selftest": "node bin/spotcheck.js mcp-registry --batch 3 --cap 300" },
-  "keywords": ["mcp", "security", "audit", "registry", "census", "spotcheck", "ai-agents"],
-  "author": "Guigui Wang (Correctover)",
-  "license": "MIT",
-  "engines": { "node": ">=16" },
-  "repository": { "type": "git", "url": "https://github.com/DSHCorrectover/mcp-registry-spotcheck" }
+ "name": "mcp-spotcheck",
+ "version": "0.1.0",
+ "description": "Independent spot-check of MCP registry endpoints: read-only initialize probes for anonymous-handshake exposure and claim drift. Read-only, zero dependencies.",
+ "bin": {
+  "mcp-spotcheck": "bin/spotcheck.js"
+ },
+ "scripts": {
+  "selftest": "node bin/spotcheck.js mcp-registry --batch 3 --cap 300"
+ },
+ "keywords": [
+  "mcp",
+  "security",
+  "audit",
+  "registry",
+  "census",
+  "spotcheck",
+  "ai-agents"
+ ],
+ "author": "Guigui Wang (Correctover)",
+ "license": "MIT",
+ "engines": {
+  "node": ">=16"
+ },
+ "repository": {
+  "type": "git",
+  "url": "https://github.com/DSHCorrectover/mcp-registry-spotcheck"
+ }
 }

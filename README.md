@@ -1,9 +1,9 @@
-# @correctover/spotcheck
+# mcp-spotcheck
 
 **Independent spot-check of MCP registry endpoints. Read-only. Zero dependencies.**
 
 ```bash
-npx @correctover/spotcheck mcp-registry --batch 50
+npx mcp-spotcheck mcp-registry --batch 50
 ```
 
 ## The pain point it answers
@@ -25,7 +25,7 @@ This CLI re-runs the spot-check instrument behind that census on your terminal, 
 - Emits a summary with Wilson 95% intervals and a `--json` mode for pipelines
 
 ```bash
-npx @correctover/spotcheck mcp-registry --batch 50 --json > spotcheck.json
+npx mcp-spotcheck mcp-registry --batch 50 --json > spotcheck.json
 ```
 
 ## Baseline you compare against

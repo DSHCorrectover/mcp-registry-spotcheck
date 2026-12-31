@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * @correctover/spotcheck — independent spot-check of MCP registry endpoints.
+ * mcp-spotcheck — independent spot-check of MCP registry endpoints.
  *
- *   npx @correctover/spotcheck mcp-registry --batch 50
+ *   npx mcp-spotcheck mcp-registry --batch 50
  *
  * Read-only probes. One initialize handshake per endpoint; no tools are
  * ever invoked. Three verdicts per endpoint:
@@ -107,7 +107,7 @@ async function main() {
   const argv = process.argv.slice(2);
   const cmd = argv[0];
   if (cmd !== 'mcp-registry' || argv.includes('--help') || argv.includes('-h')) {
-    console.log('Usage: npx @correctover/spotcheck mcp-registry [--batch N] [--json] [--seed N] [--cap N]');
+    console.log('Usage: npx mcp-spotcheck mcp-registry [--batch N] [--json] [--seed N] [--cap N]');
     process.exit(cmd === 'mcp-registry' ? 0 : 1);
   }
   const get = (f, d) => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : d; };
@@ -147,7 +147,7 @@ async function main() {
   const nDrift = rows.filter((r) => r.verdict.startsWith('CLAIM-DRIFT')).length;
   const [lo, hi] = wilson(nAnon, nReach);
   const summary = {
-    tool: '@correctover/spotcheck', version: '0.1.0', ts: new Date().toISOString(), seed,
+    tool: 'mcp-spotcheck', version: '0.1.0', ts: new Date().toISOString(), seed,
     registry_listed: listed.length, with_remote: withRemote.length, probed: rows.length,
     reachable: nReach, anonymous_handshake: nAnon, claim_drift: nDrift,
     anon_rate: nReach ? Number((nAnon / nReach).toFixed(4)) : null,
@@ -159,7 +159,7 @@ async function main() {
   if (asJson) console.log(JSON.stringify({ summary, results: rows }, null, 1));
   else {
     console.log('');
-    console.log('== @correctover/spotcheck — mcp-registry spot check ==');
+    console.log('== mcp-spotcheck — mcp-registry spot check ==');
     console.log(`listed=${summary.registry_listed} probed=${rows.length} reachable=${nReach}`);
     console.log(`ANONYMOUS-HANDSHAKE: ${nAnon}/${nReach} (${summary.anon_rate}) Wilson95 ${summary.anon_rate_wilson95}`);
     console.log(`CLAIM-DRIFT (listed but unreachable): ${nDrift}`);
