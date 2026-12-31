@@ -54,6 +54,12 @@ The spot check answers "is there exposure in this ecosystem?" The full census an
 - Exposure ≠ exploitability. The anonymous handshake is a configuration signal for defenders, not an attack tool
 - Nothing here is an RFC or IETF endorsement; the underlying receipt/verdict vocabulary is our individual IETF draft work
 
+## Where the full data lives
+
+`mcp-spotcheck` is the free spot-check. The full survey behind it — the frozen census (42,163 servers, SHA-256 anchored, weekly updates), the 229,827-vector ECR verdict library, and cross-implementation divergence baselines (Ed25519 11 impls, PQC 3,570 vectors) — is licensable. Every figure is third-party recomputable at its published anchor.
+
+**Buy sheet (assets, subscriptions, CI gates):** https://correctover.pages.dev/buy-sheet
+
 ## License
 
 MIT
